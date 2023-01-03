@@ -27,7 +27,7 @@
 - CompLikeButton: 도움 버튼 컴포넌트
 - CompSimpleButton : 심플 버튼 컴포넌트
 
-### 3. 리뷰 대 컴포넌트 구성 📦
+### 3. 리뷰 대 컴포넌트 구성 ♻️
 [리뷰 대 컴포넌트 구성](https://github.com/hokim2407/mmd_sub/wiki/2_3.-%EB%A6%AC%EB%B7%B0-%EB%8C%80-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EA%B5%AC%EC%84%B1-%E2%99%BB%EF%B8%8F)
 
 - CompHashList : 필터 리스트 + 검색 구성
