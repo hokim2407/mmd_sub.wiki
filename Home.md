@@ -9,3 +9,40 @@
 - 테일윈드 설정 및 커스텀 색상/폰트 사이즈 설정
 - 커스텀 폰트 추가
 
+## 2. 공통 컴포넌트 구성
+### 1. 공통 컴포넌트 구성 📦
+[공통 컴포넌트 구성](https://github.com/hokim2407/mmd_sub/wiki/2_1.-%EA%B3%B5%ED%86%B5-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EA%B5%AC%EC%84%B1-%F0%9F%93%A6)
+
+- CompNotoText : NotoSanskr 폰트 적용된 텍스트 컴포넌트
+- CompIconImage : 아이콘 이미지 컴포넌트
+- CompIconText : 아이콘 이미지 + 텍스트 컴포넌트
+- CompStarRate : 별점 컴포넌트
+- CompFoldableText : 접을 수 있는 텍스트 컴포넌트
+
+### 2. 리뷰 소 컴포넌트 구성 📦
+[리뷰 소 컴포넌트 구성](https://github.com/hokim2407/mmd_sub/wiki/2_2.-%EB%A6%AC%EB%B7%B0-%EC%86%8C-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EA%B5%AC%EC%84%B1-%F0%9F%93%A6)
+
+- CompHashtag : 해시태그 
+- CompTreatment  : 치료정보 컴포넌트
+- CompLikeButton: 도움 버튼 컴포넌트
+- CompSimpleButton : 심플 버튼 컴포넌트
+
+### 3. 리뷰 대 컴포넌트 구성 📦
+[리뷰 대 컴포넌트 구성](https://github.com/hokim2407/mmd_sub/wiki/2_3.-%EB%A6%AC%EB%B7%B0-%EB%8C%80-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EA%B5%AC%EC%84%B1-%E2%99%BB%EF%B8%8F)
+
+- CompHashList : 필터 리스트 + 검색 구성
+- CompReviewContentCard : 리뷰 카드구성
+- CompStarCard: 별점 상세 카드 구성
+
+
+## 3. API 구성
+[API 구성](https://github.com/hokim2407/mmd_sub/wiki/3.-API-%EA%B5%AC%EC%84%B1)
+- dotenv 설정
+- GetHospitalList API
+- GetReviewList API
+
+
+## 4. Redux 구성
+[Redux 구성](https://github.com/hokim2407/mmd_sub/wiki/4.-Redux)
+- useContext 설명
+- Redux 세팅 및 사용
